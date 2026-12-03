@@ -2174,8 +2174,8 @@
       "city": "Tainan, Taiwan"
     },
     "status": {
-      "detailedState": "Scheduled",
-      "abstractGameState": "P"
+      "detailedState": "Final",
+      "abstractGameState": "F"
     },
     "teams": {
       "away": {
@@ -2187,6 +2187,7 @@
           "league": "AWBL",
           "division": "AWBL"
         },
+        "score": 3,
         "isWinner": false
       },
       "home": {
@@ -2198,7 +2199,8 @@
           "league": "AWBL",
           "division": "AWBL"
         },
-        "isWinner": false
+        "score": 6,
+        "isWinner": true
       }
     },
     "isTie": false
