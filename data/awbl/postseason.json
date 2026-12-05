@@ -1445,35 +1445,20 @@
     "year": 2026,
     "era": "awbl_semifinals",
     "isComplete": false,
-    "isStarted": false,
+    "isStarted": true,
     "championship": {
       "id": "awbl-champ",
       "name": "AWBL Championship",
-      "format": "Single Game",
-      "isStarted": false,
-      "isComplete": false,
-      "games": []
-    },
-    "thirdPlace": {
-      "id": "awbl-third",
-      "name": "3rd Place Game",
-      "format": "Single Game",
-      "isStarted": false,
-      "isComplete": false,
-      "games": []
-    },
-    "semifinal1": {
-      "id": "awbl-semi1",
-      "name": "Semifinal 1",
       "format": "Single Game",
       "winsNeeded": 1,
       "isStarted": false,
       "isComplete": false,
       "winnerId": null,
+      "championId": null,
       "teamTop": {
-        "id": 8004,
-        "name": "Japan Amateur Baseball Association",
-        "abbrev": "JABA",
+        "id": 8003,
+        "name": "NPB Combined",
+        "abbrev": "NPB",
         "wins": 0,
         "isWinner": false
       },
@@ -1487,9 +1472,9 @@
       "games": [
         {
           "game": 1,
-          "date": "2026-12-05",
+          "date": "2026-12-06",
           "away": "Taiwan Ocean",
-          "home": "Japan Amateur Baseball Association",
+          "home": "NPB Combined",
           "winnerId": null,
           "isTie": false,
           "isFinal": false,
@@ -1497,18 +1482,18 @@
         }
       ]
     },
-    "semifinal2": {
-      "id": "awbl-semi2",
-      "name": "Semifinal 2",
+    "thirdPlace": {
+      "id": "awbl-third",
+      "name": "3rd Place Game",
       "format": "Single Game",
       "winsNeeded": 1,
       "isStarted": false,
       "isComplete": false,
       "winnerId": null,
       "teamTop": {
-        "id": 8003,
-        "name": "NPB Combined",
-        "abbrev": "NPB",
+        "id": 8004,
+        "name": "Japan Amateur Baseball Association",
+        "abbrev": "JABA",
         "wins": 0,
         "isWinner": false
       },
@@ -1522,12 +1507,90 @@
       "games": [
         {
           "game": 1,
-          "date": "2026-12-05",
+          "date": "2026-12-06",
           "away": "Taiwan Mountain",
-          "home": "NPB Combined",
+          "home": "Japan Amateur Baseball Association",
           "winnerId": null,
           "isTie": false,
           "isFinal": false,
+          "venue": "Tainan Asia-Pacific International Baseball Stadium"
+        }
+      ]
+    },
+    "semifinal1": {
+      "id": "awbl-semi1",
+      "name": "Semifinal 1",
+      "format": "Single Game",
+      "winsNeeded": 1,
+      "isStarted": true,
+      "isComplete": true,
+      "winnerId": 8001,
+      "teamTop": {
+        "id": 8004,
+        "name": "Japan Amateur Baseball Association",
+        "abbrev": "JABA",
+        "score": 1,
+        "wins": 0,
+        "isWinner": false
+      },
+      "teamBottom": {
+        "id": 8001,
+        "name": "Taiwan Ocean",
+        "abbrev": "TWO",
+        "score": 4,
+        "wins": 1,
+        "isWinner": true
+      },
+      "games": [
+        {
+          "game": 1,
+          "date": "2026-12-05",
+          "away": "Taiwan Ocean",
+          "home": "Japan Amateur Baseball Association",
+          "awayScore": 4,
+          "homeScore": 1,
+          "winnerId": 8001,
+          "isTie": false,
+          "isFinal": true,
+          "venue": "Tainan Asia-Pacific International Baseball Stadium"
+        }
+      ]
+    },
+    "semifinal2": {
+      "id": "awbl-semi2",
+      "name": "Semifinal 2",
+      "format": "Single Game",
+      "winsNeeded": 1,
+      "isStarted": true,
+      "isComplete": true,
+      "winnerId": 8003,
+      "teamTop": {
+        "id": 8003,
+        "name": "NPB Combined",
+        "abbrev": "NPB",
+        "score": 6,
+        "wins": 1,
+        "isWinner": true
+      },
+      "teamBottom": {
+        "id": 8002,
+        "name": "Taiwan Mountain",
+        "abbrev": "TWM",
+        "score": 5,
+        "wins": 0,
+        "isWinner": false
+      },
+      "games": [
+        {
+          "game": 1,
+          "date": "2026-12-05",
+          "away": "Taiwan Mountain",
+          "home": "NPB Combined",
+          "awayScore": 5,
+          "homeScore": 6,
+          "winnerId": 8003,
+          "isTie": false,
+          "isFinal": true,
           "venue": "Tainan Asia-Pacific International Baseball Stadium"
         }
       ]
